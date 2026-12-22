@@ -1,0 +1,9 @@
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\bin\Debug\netstandard2.0\Entities.deps.json
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\bin\Debug\netstandard2.0\Entities.dll
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\bin\Debug\netstandard2.0\Entities.pdb
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\obj\Debug\netstandard2.0\Entities.csprojAssemblyReference.cache
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\obj\Debug\netstandard2.0\Entities.AssemblyInfoInputs.cache
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\obj\Debug\netstandard2.0\Entities.AssemblyInfo.cs
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\obj\Debug\netstandard2.0\Entities.csproj.CoreCompileInputs.cache
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\obj\Debug\netstandard2.0\Entities.dll
+F:\Educations\Yazılım Geliştirici Yetiştirme Kampı - Engin Demiroğ\007 - C#\MyFinalProject\Entities\obj\Debug\netstandard2.0\Entities.pdb
