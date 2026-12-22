@@ -11,7 +11,7 @@ namespace ConsoleUI
         {
             ProductManager productManager = new ProductManager(new EfProductDal());//new InMemoryProductDal()
 
-            foreach (var p in productManager.GetByUnitPrice(50,100)) //productManager.GetAll()    productManager.GetAllByCategoryId(2)
+            foreach (var p in productManager.GetByUnitPrice(50,100)) //productManager.GetAll()    productManager.GetAllByCategoryId(2)  ...vb
             {
                 Console.WriteLine(p.ProductName);
             }
